@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities | Outdoor Living Centre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="title">Outdoor Living Centre</h1>
+        <nav class="pages">
+            <ul>
+                <li><a href="OLChome.html">Home</a></li>
+                <li><a href="OLCaccomodations.html">Accommodations</a></li>
+                <li class="active"><a href="OLCactivities.html">Activities</a></li>
+                <li><a href="OLCnewsAndEvents.html">News & Events</a></li>
+                <li><a href="OLCcontact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="OLCbooking.html" class="cta-button">Book Now</a>
+    </header>
+
+    <main id="root">
+        <section class="page-header">
+            <h2>Nature Pursuits & Resort Facilities</h2>
+            <p>Explore the top-notch outdoor recreation and wellness activities available during your serene escape.</p>
+        </section>
+
+        <div class="activities-layout">
+            
+            <aside class="filter-sidebar">
+                <h3>Filter Activities</h3>
+                <input type="search" placeholder="Search by keyword..." class="search-input">
+                
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <label><input type="checkbox" name="category" value="adventure"> Adventure</label>
+                    <label><input type="checkbox" name="category" value="wellness"> Wellness</label>
+                    <label><input type="checkbox" name="category" value="trails"> Trails (Dirt Bike)</label>
+                    <label><input type="checkbox" name="category" value="water"> Water Sports</label>
+                </div>
+            </aside>
+            
+            <section class="activity-grid">
+                <div class="card activity-card">
+                    <img src="dirtbike.jpg" alt="Dirt Bike Trails">
+                    <h4>Dirt Bike Trails</h4>
+                    <p>Explore miles of rugged terrain on our maintained, private trails. Beginner and expert routes available.</p>
+                    <a href="#" class="details-link">Learn More</a>
+                </div>
+
+                <div class="card activity-card">
+                    <img src="yoga.jpeg" alt="Outdoor Yoga">
+                    <h4>Riverside Yoga</h4>
+                    <p>Start your day with a guided vinyasa class by the river, focused on relaxation and rejuvenation.</p>
+                    <a href="#" class="details-link">Learn More</a>
+                </div>
+
+                </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Outdoor Living Centre. All rights reserved.</p>
+    </footer>
+    <script src="bundle.js"></script>
+</body>
+</html>
